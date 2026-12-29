@@ -2,8 +2,7 @@ cask "doan" do
   version "0.1.61"
   sha256 "96ffd5ad6d1d7900753301f94354e07f914246a7e0ae4d9987e7bdba93a0ab84"
 
-  url "https://github.com/SinhyeokKang/doan-design/releases/download/v#{version}/Doan-macos-arm64.dmg",
-      verified: "github.com/SinhyeokKang/doan-design/"
+  url "https://github.com/SinhyeokKang/doan-design/releases/download/v#{version}/Doan-macos-arm64.dmg"
   name "Doan"
   desc "Design app for coding with agents"
   homepage "https://doan.design/"
