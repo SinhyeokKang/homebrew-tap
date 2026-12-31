@@ -1,6 +1,6 @@
 cask "doan" do
-  version "0.1.63"
-  sha256 "80d0176ebd41ad382381bfbbf00e6b64399491aff1fee12a9fecc1b0edd6151b"
+  version "0.1.64"
+  sha256 "394ab8fb328004e7e655b2050b2bfdb9cec18ce3bb02b1d06ee2341db560ac1e"
 
   url "https://github.com/SinhyeokKang/doan-design/releases/download/v#{version}/Doan-macos-arm64.dmg"
   name "Doan"
